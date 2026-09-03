@@ -1,0 +1,54 @@
+#barra {
+  background-color: black;
+  width: 20px;
+  height: 150px;
+  margin: auto;
+}
+
+#semaforo {
+  background-color: black;
+  width: 150px;
+  height: 400px;
+  margin: auto;
+  border-radius: 10px;
+  padding-top: 20px;
+}
+
+.luz {
+  margin: auto;
+  width: 120px;
+  height: 120px;
+  border-radius: 100%;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.luz.roja {
+  background-color: #660000;
+  margin-bottom: 10px;
+}
+
+.luz.amarilla {
+  background-color: #666600;
+  margin-bottom: 10px;
+}
+
+.luz.verde {
+  background-color: #006600;
+}
+
+/* Estados encendidos */
+.luz.roja.encendida {
+  background-color: red;
+  box-shadow: 0 0 30px #ff0000;
+}
+
+.luz.amarilla.encendida {
+  background-color: yellow;
+  box-shadow: 0 0 30px #ffff00;
+}
+
+.luz.verde.encendida {
+  background-color: green;
+  box-shadow: 0 0 30px #00ff00;
+}
